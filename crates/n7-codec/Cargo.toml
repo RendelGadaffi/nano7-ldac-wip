@@ -1,0 +1,15 @@
+[package]
+name = "n7-codec"
+description = "A2DP codec adapters: LDAC/SBC/aptX frame streams to interleaved i16 PCM"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+n7-a2dp.workspace = true
+symphonia-codec-aptx.workspace = true
+symphonia-codec-ldac.workspace = true
+symphonia-codec-sbc.workspace = true
+symphonia-core.workspace = true
+thiserror.workspace = true

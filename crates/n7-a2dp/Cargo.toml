@@ -1,0 +1,10 @@
+[package]
+name = "n7-a2dp"
+description = "A2DP codec capabilities and RTP depacketization (pure data, no I/O)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+thiserror.workspace = true

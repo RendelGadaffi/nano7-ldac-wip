@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["crates/n7-a2dp", "crates/n7-codec", "crates/n7-transport"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+[workspace.dependencies]
+n7-a2dp = { path = "crates/n7-a2dp" }
+n7-codec = { path = "crates/n7-codec" }
+symphonia-core = { git = "https://github.com/M0Rf30/Symphonia", rev = "1692e6a1aaefe8da2c4314e0df7b75a6dd17bed7" }
+symphonia-codec-aptx = { git = "https://github.com/M0Rf30/Symphonia", rev = "1692e6a1aaefe8da2c4314e0df7b75a6dd17bed7" }
+symphonia-codec-ldac = { git = "https://github.com/M0Rf30/Symphonia", rev = "1692e6a1aaefe8da2c4314e0df7b75a6dd17bed7" }
+symphonia-codec-sbc = { git = "https://github.com/M0Rf30/Symphonia", rev = "1692e6a1aaefe8da2c4314e0df7b75a6dd17bed7" }
+thiserror = "2"

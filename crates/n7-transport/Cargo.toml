@@ -1,0 +1,12 @@
+[package]
+name = "n7-transport"
+description = "A2DP media transport pipeline: RTP packets to decoded PCM, plus codec selection"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+n7-a2dp.workspace = true
+n7-codec.workspace = true
+thiserror.workspace = true
